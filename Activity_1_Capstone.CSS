@@ -1,0 +1,12 @@
+:root {
+    --bg:#ffffff;
+    --tint:#fff6f5;
+    --text: #333333;
+    --muted:#666666;
+    --line:#d8dde6;
+    --orange:#ff5a43;
+
+}
+
+html {scroll-behavior: smooth; scroll-padding-top: 72px;}
+
