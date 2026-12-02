@@ -1,0 +1,23 @@
+:root {
+    --bg:#ffffff;
+    --tint:#fff6f5;
+    --text: #333333;
+    --muted:#666666;
+    --line:#d8dde6;
+    --orange:#ff5a43;
+
+}
+
+html {scroll-behavior: smooth; scroll-padding-top: 72px;}
+body { padding-top: 56px; background: var(--bg); color: var(--text); font-family: 'Montserrat', Arial, sans-serif; line-height: 1.6; }
+h1, h2, h3, h4, h5, .navbar-brand { font-weight: 600; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 700; line-height: 1.15; letter-spacing: -1px; }
+.label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+
+
+
+
+
+/* contact form */
+.form-control { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 4px; }
+.form-control:focus { background: var(--bg); color: var(--text); border-color: var(--orange); box-shadow: 0 0 0 3px rgba(255, 90, 67, 0.3); }
